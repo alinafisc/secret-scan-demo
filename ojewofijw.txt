@@ -1,0 +1,5 @@
+# Secret-Scan-Test — kein echter Token
+# Dieses Muster löst immer einen GitHub-Alert aus.
+
+GITHUB_TOKEN=ghp_1234567890ABCDEFGHIJKLMNopqrstuvwxyzABCD12
+AWS_SECRET_ACCESS_KEY=ABCD1234abcd1234ABCD1234abcd1234ABCD1234
